@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/colorPrimary"
+            android:padding="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚗 CarLocation"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#CCffffff"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Stats grid -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="10dp">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/card_bg" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvNbVoitures" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textSize="30sp"
+                    android:textStyle="bold" android:textColor="@color/colorPrimary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Voitures" android:textColor="#666" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/card_bg" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvNbDispo" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textSize="30sp"
+                    android:textStyle="bold" android:textColor="#4CAF50"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Disponibles" android:textColor="#666" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/card_bg" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvNbClients" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textSize="30sp"
+                    android:textStyle="bold" android:textColor="#FF9800"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Clients" android:textColor="#666" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/card_bg" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvNbReservations" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textSize="30sp"
+                    android:textStyle="bold" android:textColor="#2196F3"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Réservations" android:textColor="#666" android:textSize="13sp"/>
+            </LinearLayout>
+        </GridLayout>
+
+        <!-- Navigation buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <Button android:id="@+id/btnVoitures"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="🚗  Gestion des Voitures"
+                android:backgroundTint="@color/colorPrimary"
+                android:layout_marginBottom="10dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnClients"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="👤  Gestion des Clients"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginBottom="10dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnReservations"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="📋  Gestion des Réservations"
+                android:backgroundTint="#FF9800"
+                android:layout_marginBottom="10dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnPaiements"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="💰  Historique des Paiements"
+                android:backgroundTint="#2196F3"
+                android:layout_marginBottom="10dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnUtilisateurs"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="⚙️  Gestion des Utilisateurs"
+                android:backgroundTint="#9C27B0"
+                android:layout_marginBottom="20dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnRapport"
+                android:layout_width="match_parent" android:layout_height="54dp"
+                android:text="📊  Rapports &amp; Statistiques"
+                android:backgroundTint="#607D8B"
+                android:layout_marginBottom="10dp" android:textSize="15sp"/>
+
+            <Button android:id="@+id/btnLogout"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Se déconnecter"
+                android:backgroundTint="#F44336"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
